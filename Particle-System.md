@@ -4,6 +4,5 @@ All particles are held by their respective emitters. Any particle spawned will s
 
 ```
 ParticleEmitter emitter;
-
 ParticalManager.addEmitter(&emitter);
 ```
