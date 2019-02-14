@@ -3,4 +3,5 @@ All particles are held by their respective emitters. Any particle spawned will s
 ## Creating and linking emitter
 
 `ParticleEmitter emitter;`
+
 `ParticalManager.addEmitter(&emitter);`
