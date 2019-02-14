@@ -23,7 +23,7 @@ emitter.playEmitter(0.1f) //Will fire particles for 0.1 seconds
 emitter.playEmitter(0) // Will fire particles indefinitely
 ```
 
-##Emitter properties
+## Emitter properties
 Emitters start with some default properties but can be changed by calling appropiate functions.
 Values shown in example are the default values.
 ```
