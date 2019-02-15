@@ -1,1 +1,1 @@
-Welcome to the GameProject wiki!
+When you can't be bothered reading the code
