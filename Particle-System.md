@@ -4,6 +4,8 @@ All particles are held by their respective emitters. Any particle spawned will s
 Create an emitter object were relevant and link it to the particleManager
 
 ```
+renderer.pushParticleManager(&ParticleManager)
+
 ParticleEmitter emitter;
 ParticleManager.addEmitter(&emitter);
 ```
