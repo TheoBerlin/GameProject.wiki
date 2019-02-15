@@ -16,7 +16,16 @@ struct ExampleEvent : public Event
 ```
 
 ## Subscribe to an Event
+To subscribe to an event, use the EventBus subscribe function. A function with the event you want to subscribe to need to exist in the class before this is being done. See example below.
 
+```
+ExampleClass::exampleFunction(ExampleEvent * e);
+
+ExampleClass::ExampleClass()
+{
+    EventBus::get().subscribe(this, &ExampleClass::exampleFunction);
+}
+```
 
 ## Publish to an Event
 To publish to an event, use the EventBus publish function. The param requires an Event pointer to be sent, this can be created in the function parentheses.
@@ -25,4 +34,11 @@ To publish to an event, use the EventBus publish function. The param requires an
 EventBus::get().publish(&ExampleEvent(param1));
 ```
 
-The 
+Alternative, the event can be created outside of the function.
+
+```
+ExampleEvent e(param1);
+EventBus::get().publish(&e);
+``` 
+
+The event can be safely destroyed after the publish function.
